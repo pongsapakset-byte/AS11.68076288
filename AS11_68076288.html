@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>AS11_68076288 PONGSAPAK SETHIN</title>
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dfe9f3, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 30px;
+    background: transparent;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.image-grid img {
+    width: 100%;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.image-grid img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+button {
+    padding: 12px 30px;
+    margin: 10px;
+    border: none;
+    border-radius: 25px; 
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button:active {
+    opacity: 0.5;
+    transform: scale(0.95);
+}
+
+.red {
+    background-color: #ff9999;
+    color: #660000;
+}
+
+.green {
+    background-color: #99d999;
+    color: #003300;
+}
+
+.blue {
+    background-color: #3399ff;
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>JavaScript Basic</h1>
+<p>Assignment 11 68076288</p>
+
+<button class="red" onclick="changeColor('#ff9999')">Red</button>
+<button class="green" onclick="changeColor('#99d999')">Green</button>
+<button class="blue" onclick="changeColor('#3399ff')">Blue</button>
+
+<div class="image-grid">
+    <img src="rollover/j1.jpg">
+    <img src="rollover/j2.jpg">
+    <img src="rollover/j3.jpg">
+    <img src="rollover/j4.jpg">
+</div>
+
+</div>
+
+<script>
+function changeColor(color){
+    document.body.style.background = color;
+}
+</script>
+
+</body>
+</html>
